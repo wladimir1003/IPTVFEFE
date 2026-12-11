@@ -458,7 +458,7 @@ https://v4.tustreaming.cl:2020/hls/tv4television/tv4television.m3u8?PlaylistM3UC
 #EXTINF:-1 tvg-id="1148" tvg-name="Juntos TV" tvg-logo="https://cdn.m3u.cl/logo/1148_Juntos_TV.png", Juntos TV | CL
 https://video.juntostvchile.cl:8879/hls/web-jntv.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="948" tvg-name="San Pedro Conecta" tvg-logo="https://cdn.m3u.cl/logo/948_San_Pedro_Conecta.png", San Pedro Conecta | CL
-https://video.ipstream.cl:3710/hybrid/play.m3u8?PlaylistM3UCL
+https://video.ipstream.cl:3710/live/sanpedroconectalive.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="810" tvg-name="Club TV" tvg-logo="https://cdn.m3u.cl/logo/810_Club_TV.png", Club TV | CL
 https://tv.arkeo.cl:1936/clubtv/clubtv/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="82" tvg-name="Teleangol Radio" tvg-logo="https://cdn.m3u.cl/logo/82_Teleangol_Radio.png", Teleangol Radio | CL
