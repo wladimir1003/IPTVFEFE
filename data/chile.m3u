@@ -55,6 +55,8 @@ https://trun.suyaitv.cl/memfs/d0835165-7fb4-4982-8336-84a7f4522908.m3u8?Playlist
 https://183.bozztv.com/giatv/giatv-labrarnoticias/labrarnoticias/chunks.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="1487" tvg-name="Radio Labrar TV" tvg-logo="https://cdn.m3u.cl/logo/1487_Radio_Labrar_TV.png", Radio Labrar TV ✪ | CL
 https://183.bozztv.com/giatv/giatv-radiolabrartv/radiolabrartv/chunks.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-id="1813" tvg-name="LibelulaChile TV" tvg-logo="https://cdn.m3u.cl/logo/1813_LibelulaChile_TV.png", LibelulaChile TV ✪ | CL
+https://radio.libelulachile.cl:8443/memfs/cc535559-8b6e-4149-9e93-837d8aeeb91f.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="1812" tvg-name="Radio Los Muermos" tvg-logo="https://cdn.m3u.cl/logo/1812_Radio_Los_Muermos.png", Radio Los Muermos ✪ | CL
 https://cl-2.backend.energeek.cl/tvm/radiomuermos/index.fmp4.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="1098" tvg-name="CRTV" tvg-logo="https://cdn.m3u.cl/logo/1098_CRTV.png", CRTV ✪ | CL
