@@ -74,7 +74,7 @@ https://multistream.comunikados.cl/live/ruta215/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="1803" tvg-name="PalMundo FM" tvg-logo="https://cdn.m3u.cl/logo/1803_PalMundo_FM.png", PalMundo FM ✪ | CL
 https://streampanelcp.palmundofm.cl/hls/palmundofm/visual/live.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="1801" tvg-name="Radio FM Dance" tvg-logo="https://cdn.m3u.cl/logo/1801_Radio_FM_Dance.png", Radio FM Dance ✪ | CL
-https://stream.radiofmdance.cl/memfs/9dbb05a1-60de-450c-b0b6-d2be5bf0126e.m3u8?PlaylistM3UCL
+https://stream.radiofmdance.cl/app/stream/llhls.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="1798" tvg-name="LCR Televisión" tvg-logo="https://cdn.m3u.cl/logo/1798_LCR_Television.png", LCR Televisión ✪ | CL
 https://stream2.blserver.cl/hls/expreziontv2/index.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="1796" tvg-name="ShowtimeTV" tvg-logo="https://cdn.m3u.cl/logo/1796_ShowtimeTV.png", ShowtimeTV ✪ | CL
