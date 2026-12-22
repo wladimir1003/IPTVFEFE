@@ -128,7 +128,7 @@ https://5ff3d9babae13.streamlock.net:443/krjrtsstzv/krjrtsstzv/playlist.m3u8?Pla
 #EXTINF:-1 tvg-id="1744" tvg-name="Radio UNIACC" tvg-logo="https://cdn.m3u.cl/logo/1744_Radio_UNIACC.png", Radio UNIACC ✪ | CL
 https://scl.edge.grupoz.cl/uniaccastream/live/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="1743" tvg-name="El Radar" tvg-logo="https://cdn.m3u.cl/logo/1743_El_Radar.png", El Radar ✪ | CL
-https://video.ipstream.cl:3459/hybrid/play.m3u8?PlaylistM3UCL
+https://panel.tvstream.cl:1936/xzfsepkbtx/xzfsepkbtx/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="1734" tvg-name="Lila TV Pencahue" tvg-logo="https://cdn.m3u.cl/logo/1734_Lila_TV_Pencahue.png", Lila TV Pencahue ✪ | CL
 https://tv.arkeo.cl:1936/radiolila/radiolila/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="1731" tvg-name="Guns n Roses Fans" tvg-logo="https://cdn.m3u.cl/logo/1731_Guns_n_Roses_Fans.png", Guns n Roses Fans ✪ | CL
