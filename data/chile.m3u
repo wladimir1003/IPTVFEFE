@@ -55,6 +55,8 @@ https://trun.suyaitv.cl/memfs/d0835165-7fb4-4982-8336-84a7f4522908.m3u8?Playlist
 https://183.bozztv.com/giatv/giatv-labrarnoticias/labrarnoticias/chunks.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="1487" tvg-name="Radio Labrar TV" tvg-logo="https://cdn.m3u.cl/logo/1487_Radio_Labrar_TV.png", Radio Labrar TV ✪ | CL
 https://183.bozztv.com/giatv/giatv-radiolabrartv/radiolabrartv/chunks.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-id="1815" tvg-name="Gran Hermano Chile" tvg-logo="https://cdn.m3u.cl/logo/1815_Gran_Hermano_Chile.png", Gran Hermano Chile ✪ | CL
+https://redirector.rudo.video/hls-video/10b92cafdf3646cbc1e727f3dc76863621a327fd/ghcl/ghcl.smil/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="1814" tvg-name="Rio Bueno Noticias" tvg-logo="https://cdn.m3u.cl/logo/1814_Rio_Bueno_Noticias.png", Rio Bueno Noticias ✪ | CL
 https://mist89.homestreamiptv.com/hls/rbmtv/index.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="1813" tvg-name="LibelulaChile TV" tvg-logo="https://cdn.m3u.cl/logo/1813_LibelulaChile_TV.png", LibelulaChile TV ✪ | CL
