@@ -330,7 +330,7 @@ https://redirector.dps.live/hls/turno/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="1626" tvg-name="C y G TV" tvg-logo="https://cdn.m3u.cl/logo/1626_C_y_G_TV.png", C y G TV | CL
 https://stream.cygtv.cl/live/cygtv/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="1622" tvg-name="Dodo TV" tvg-logo="https://cdn.m3u.cl/logo/1622_Dodo_TV.png", Dodo TV | CL
-https://cloud5.streaminglivehd.com:3651/hybrid/play.m3u8?PlaylistM3UCL
+https://streamthree.cloudhostservers.com:3008/stream/play.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="1615" tvg-name="Bombi TV" tvg-logo="https://cdn.m3u.cl/logo/1615_Bombi_TV.png", Bombi TV | CL
 https://tv.arkeo.cl:1936/bombitv/bombitv/playlist.m3u8?PlaylistM3UCL
 #EXTINF:-1 tvg-id="1598" tvg-name="FutGO" tvg-logo="https://cdn.m3u.cl/logo/1598_FutGO.png", FutGO | CL
